@@ -1,4 +1,12 @@
+import Etiqueta  from './Etiqueta.jsx'
+
 function CartaoReceita() {
+  
+  const preparo = 20
+  const cozimento = 15
+  const porcoes = 4
+  const nota = 4.6
+
   return (
     <article className="cartao">
       <img
@@ -8,7 +16,10 @@ function CartaoReceita() {
       />
       <div className="cartao__corpo">
         <h2 className="cartao__nome">Pizza margherita</h2>
+        <p className="cartao__info">Italiana, {preparo + cozimento} minutos</p>
+        <p className="cartao__info" >Porções: {porcoes} Nota: {nota}</p>
       </div>
+      <div className="cartao__rodape" ><Etiqueta dificuldade="Easy" /></div>
     </article>
   )
 }

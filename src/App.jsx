@@ -8,6 +8,7 @@ import Cabecalho from './components/Cabecalho.jsx'
 import Rodape from './components/Rodape.jsx'
 import CartaoReceita from './components/CartaoReceita.jsx'
 
+
 function App() {
   return (
     <>
