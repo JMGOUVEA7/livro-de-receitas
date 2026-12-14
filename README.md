@@ -1,6 +1,6 @@
 # Livro de Receitas
 
-> **Etapa 4 (E27):** O app mostra receitas com foto, cozinha, tempo de preparo, dificuldade e avaliação. A pessoa pode buscar receitas e marcar ou desmarcar favoritas. As receitas vêm da API DummyJSON.
+> O app mostra receitas com foto, cozinha, tempo de preparo, dificuldade e avaliação. A pessoa pode buscar receitas e marcar ou desmarcar favoritas. As receitas vêm da API DummyJSON.
 
 ## Como rodar
 
@@ -17,7 +17,7 @@ Para desligar o servidor, aperte `Ctrl + C` no terminal.
 
 ## Feito por
 
-> **Etapa 4 (E27):** José MIguel https://github.com/JMGOUVEA7.
+> José MIguel https://github.com/JMGOUVEA7.
 
 ---
 
