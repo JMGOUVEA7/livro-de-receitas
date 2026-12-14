@@ -1,7 +1,6 @@
 # Livro de Receitas
 
-> **Etapa 4 (E27):** troque este parágrafo por duas ou três frases suas: o que o app mostra,
-> o que a pessoa consegue fazer nele e de onde vêm as receitas.
+> **Etapa 4 (E27):** O app mostra receitas com foto, cozinha, tempo de preparo, dificuldade e avaliação. A pessoa pode buscar receitas e marcar ou desmarcar favoritas. As receitas vêm da API DummyJSON.
 
 ## Como rodar
 
@@ -13,13 +12,12 @@ Para desligar o servidor, aperte `Ctrl + C` no terminal.
 
 ## Tela
 
-> **Etapa 4 (E27):** tire um print do app funcionando, salve como `docs/tela.png`
-> e troque este parágrafo por esta linha:
-> `![Tela do Livro de Receitas](docs/tela.png)`
+
+> ![Tela do Livro de Receitas](docs/tela.png)
 
 ## Feito por
 
-> **Etapa 4 (E27):** o seu nome e o link do seu GitHub.
+> **Etapa 4 (E27):** José MIguel https://github.com/JMGOUVEA7.
 
 ---
 
